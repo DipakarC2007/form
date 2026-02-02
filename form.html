@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Enrollment Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-con">
+        <h1>Course Enrollment</h1>
+
+        <form>
+            <label>Full Name</label><br>
+            <input type="text" required class="inp">
+            <br>
+            <label>Email</label><br>
+            <input type="email" placeholder="someone@example.com" class="inp"><br>
+            <label>Phone Number</label><br>
+            <input type="text" required class="inp"><br>
+            <label>Course</label><br>
+            <select>
+                <option>-Select-</option>
+                <option>DBMS</option>
+                <option>DAA</option>
+                <option>DSA</option>
+                <option>TDPL</option>
+            </select><br>
+            <label>Gender</label><br>
+            <input type="radio" name="gender">
+            <label>Male</label><br>
+            <input type="radio" name="gender">
+            <label>Female</label>
+            <br><br>
+            <input type="checkbox" required>
+            <label>I agree to the Terms and Conditions</label><br>
+
+            <button>ENROLL</button>
+        </form>
+    </div>
+</body>
+</html>
